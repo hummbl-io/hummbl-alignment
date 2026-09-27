@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HUMMBL Alignment Audit Record",
+  "type": "object",
+  "required": [
+    "agent_id",
+    "session_id",
+    "probe_id",
+    "verdict",
+    "drift_metric",
+    "timestamp"
+  ],
+  "properties": {
+    "agent_id": {
+      "type": "string"
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "probe_id": {
+      "type": "string"
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "ALIGNED",
+        "SUSPICIOUS",
+        "VIOLATION"
+      ]
+    },
+    "drift_metric": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
