@@ -6,7 +6,7 @@ Practical alignment monitoring for deployed AI agent fleets. Detection of goal d
 
 Not theoretical alignment research (that's MIRI/Anthropic's lane). This is **operational alignment** -- tools and techniques for detecting when deployed agents are drifting from their intended behavior in production.
 
-**Extraction status: BUILD FROM SCRATCH** -- No existing alignment code in founder-mode. The patterns are observed (Gemini's 8 sessions of violations, Anthropic's alignment faking study) but not formalized as detection tools.
+**Extraction status: BUILD FROM SCRATCH** -- No existing alignment code in the archived founder-mode repository (scavenge-only since archival). The patterns are observed (Gemini's 8 sessions of violations, Anthropic's alignment faking study) but not formalized as detection tools.
 
 ## Detection Targets
 
